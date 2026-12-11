@@ -65,12 +65,16 @@ An open-source initiative focused on releasing free datasets, public-domain mode
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=prowiddan&show_icons=false&theme=dark&hide_border=true&count_private=true" alt="Sujayram's GitHub Stats" width="48%" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=prowiddan&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ProWiddan&theme=github_dark" alt="ProWiddan GitHub Profile Details" width="97%" />
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prowiddan&theme=react-dark&hide_border=true" alt="Contribution Graph" width="97%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ProWiddan&theme=github_dark" alt="ProWiddan GitHub Stats" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ProWiddan&theme=github_dark" alt="Most Commit Language" width="48%" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=ProWiddan&theme=github-dark-high-contrast&background=0D1117&hide_border=true" alt="ProWiddan Streak Stats" width="60%" />
 
 </div>
 
