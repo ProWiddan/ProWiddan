@@ -3,7 +3,7 @@
 # Sujayram Prasad
 ### Co-Founder @ EduDev Commons | Embedded Systems, Cybersecurity & Developer
 
-[Website](https://prowiddan.me) • [LinkedIn](https://www.linkedin.com/in/sujayram-prasad/) • [Email](mailto:sujayramprasad@gmail.com) • [Instagram](https://www.instagram.com/sujayram_prasad/)
+[Website](https://prowiddan.me) • [Email](mailto:sujayramprasad@gmail.com) • [LinkedIn](https://www.linkedin.com/in/sujayram-prasad/) • [Instagram](https://www.instagram.com/sujayram_prasad/)
 
 ---
 
