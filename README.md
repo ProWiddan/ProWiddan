@@ -14,7 +14,7 @@
 I am a developer and cybersecurity enthusiast with a focus on open-source infrastructure, hardware-software integration, and full-stack development. As the Co-Founder of EduDev Commons, I build public-domain models, open datasets, and accessible digital tools for developers, researchers, and educators globally.
 
 - **Current Focus:** Building open educational infrastructure and open-source developer tools at EduDev Commons.
-- **Personal Site:** Check out my work, writing, and updates at [prowiddan.me](https://prowiddan.me).
+- **Personal Site:** Check out my portfolio at [prowiddan.me](https://prowiddan.me).
 - **Interests:** Embedded Systems, IoT, Cybersecurity, System Architecture, and Open Datasets.
 - **Background:** CBSE Class 12 student (PCMB) based in Muscat, Oman, passionate about computer science and hardware engineering.
 - **Contact:** sujayramprasad@gmail.com
