@@ -54,6 +54,7 @@ An open-source initiative focused on releasing free datasets, public-domain mode
 ### Featured Projects
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **QuestFlow** | Privacy-first Chrome extension (MV3) for tracking and automating Discord Quests locally | JavaScript, Manifest V3, Chrome APIs | [QuestFlow](https://github.com/ProWiddan/QuestFlow) |
 | **Smart Water Dispenser** | IoT touchless water dispenser with distance-mapped volume selection and Web UI | C++, ESP32, FreeRTOS, AsyncWebServer | [Esp32 Touchless Water Dispenser](https://github.com/ProWiddan/ESP32-Smart-Touchless-Water-Dispenser) |
 | **EduDev Infrastructure** | Open-source data pipelines and public model integrations | Python, Open Data | [Hugging Face](https://huggingface.co/EduDevCommons) |
 | **Personal Portfolio** | Main hub showcasing portfolio projects, logs, and contact links | Web Technologies | [prowiddan.me](https://prowiddan.me) |
